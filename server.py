@@ -42,8 +42,18 @@ app = Flask(__name__)
 app.config['SECRET_KEY'] = 'wormy_secret_key'
 socketio = SocketIO(app, cors_allowed_origins="*")
 
-# HTML con botones Join y envío de player id en /input
-with open("index.html", "r", encoding="utf-8") as f:
+from flask import send_from_directory
+import os
+
+PUBLIC_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
+
+@app.route('/public/<path:filename>')
+def public_files(filename):
+    """Serve files from the public/ directory"""
+    return send_from_directory(PUBLIC_DIR, filename)
+
+# HTML con botones Join y envío de player id en /
+with open(os.path.join(PUBLIC_DIR, "index.html"), "r", encoding="utf-8") as f:
     HTML = f.read()
 
 

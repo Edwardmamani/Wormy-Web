@@ -1,0 +1,94 @@
+/* Estilos para el juego Wormy Web */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #1a1a1a;
+  color: #ffffff;
+}
+
+.wrap {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h2 {
+  color: #00ff00;
+  margin-bottom: 20px;
+}
+
+.room-input {
+  margin-bottom: 20px;
+}
+
+#roomInput {
+  padding: 8px 12px;
+  border: 2px solid #00ff00;
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+#roomInput:focus {
+  outline: none;
+  border-color: #00cc00;
+}
+
+#gameCanvas {
+  border: 2px solid #00ff00;
+  background-color: #000000;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hint {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+kbd {
+  background-color: #333333;
+  border: 1px solid #666666;
+  border-radius: 3px;
+  padding: 2px 6px;
+  font-family: monospace;
+  color: #00ff00;
+}
+
+#joinBtn {
+  background-color: #00ff00;
+  color: #000000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#joinBtn:hover {
+  background-color: #00cc00;
+}
+
+#joinBtn:active {
+  background-color: #009900;
+}
+
+.player {
+  color: #00ff00;
+  font-weight: bold;
+  font-size: 16px;
+}
